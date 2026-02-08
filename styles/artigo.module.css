@@ -1,0 +1,86 @@
+.book {
+  display: flex;
+  gap: 2rem;
+  padding: 2rem;
+  background: #fdf6e3;
+  min-height: 80vh;
+  border: 2px solid #ccc;
+  border-radius: 12px;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+}
+
+.leftPage {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff8dc;
+  border-right: 2px solid #ddd;
+  padding: 1rem;
+}
+
+.rightPage {
+  flex: 2;
+  background: #fff;
+  padding: 2rem;
+  border-left: 2px solid #ddd;
+}
+
+.image {
+  max-width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.rightPage h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.rightPage p {
+  margin: 0.5rem 0;
+  color: #555;
+}
+
+.content {
+  margin-top: 1rem;
+  line-height: 1.6;
+  column-count: 2; /* duas colunas como livro aberto */
+  column-gap: 2rem;
+}
+
+.imageDescription {
+  margin-top: 2rem;
+  padding: 1rem;
+  border-left: 4px solid;
+  border-radius: 6px;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* Cores diferentes para cada artigo */
+.book:nth-child(1) .imageDescription {
+  background: #ffe6e6;
+  border-color: #ff6b6b;
+}
+
+.book:nth-child(2) .imageDescription {
+  background: #e6f9f7;
+  border-color: #4ecdc4;
+}
+
+.book:nth-child(3) .imageDescription {
+  background: #fff9e6;
+  border-color: #ffe66d;
+}
+
+.book:nth-child(4) .imageDescription {
+  background: #e6f0f2;
+  border-color: #1a535c;
+}
+
+.book:nth-child(5) .imageDescription {
+  background: #fff3e6;
+  border-color: #ff9f1c;
+}

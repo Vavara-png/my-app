@@ -1,0 +1,16 @@
+[
+  {
+    "title": "Primeiro Artigo",
+    "author": "Fernando",
+    "date": "2026-02-01",
+    "content": "Assuntos de img aleatórias...",
+    "image": "https://picsum.photos/id/237/800/400"
+  },
+  {
+    "title": "Segundo Artigo",
+    "author": "Maria",
+    "date": "2026-02-02",
+    "content": "Conteúdos de img aleatórias...",
+    "image": "https://picsum.photos/id/238/800/400"
+  }
+]
