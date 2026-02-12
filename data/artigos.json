@@ -1,16 +1,20 @@
 [
   {
     "title": "Primeiro Artigo",
+    "slug": "primeiro-artigo",
     "author": "Fernando",
     "date": "2026-02-01",
     "content": "Assuntos de img aleatórias...",
-    "image": "https://picsum.photos/id/237/800/400"
+    "image": "/images/artigo1.jpg",
+    "description": "Uma reflexão sobre criatividade e movimento."
   },
   {
     "title": "Segundo Artigo",
+    "slug": "segundo-artigo",
     "author": "Maria",
     "date": "2026-02-02",
     "content": "Conteúdos de img aleatórias...",
-    "image": "https://picsum.photos/id/238/800/400"
+    "image": "/images/artigo2.jpg",
+    "description": "Explorando tranquilidade e equilíbrio nas ideias."
   }
 ]

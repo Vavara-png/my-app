@@ -1,7 +1,7 @@
 import fs from "fs";
 import path from "path";
+import Image from "next/image";
 import Link from "next/link";
-import slugify from "slugify";
 import styles from "@/styles/page.module.css";
 import { Artigo } from "@/types/artigo";
 
@@ -19,26 +19,26 @@ export default async function HomePage() {
       <div className={styles.content}>
         <h2 className={styles.title}>Últimos Artigos</h2>
         <div className={styles.grid}>
-          {artigos.map((artigo: Artigo, index: number) => {
-            const slug = slugify(artigo.title, { lower: true, strict: true });
-            const imageUrl = artigo.image || `https://picsum.photos/400/200?random=${index}`;
-            return (
-              <Link
-                key={slug}
-                href={`/imagem?src=${encodeURIComponent(imageUrl)}`}
-                className={styles.card}
-              >
-                <img
-                  src={imageUrl}
-                  alt={artigo.title}
-                  className={styles.cardImage}
-                />
-                <h3>{artigo.title}</h3>
-                <p><strong>{artigo.author}</strong> • {artigo.date}</p>
-                <p>{artigo.content.slice(0, 100)}...</p>
-              </Link>
-            );
-          })}
+          {artigos.map((artigo: Artigo) => (
+            <Link
+              key={artigo.slug}
+              href={`/artigos/${artigo.slug}`}
+              className={styles.card}
+            >
+              <Image
+                src={artigo.image ?? "/fallback.jpg"} // agora usa imagens locais .jpg
+                alt={artigo.title}
+                width={400}
+                height={200}
+                className={styles.cardImage}
+              />
+              <h3>{artigo.title}</h3>
+              <p>
+                <strong>{artigo.author}</strong> • {artigo.date}
+              </p>
+              <p>{artigo.description ?? artigo.content.slice(0, 100)}...</p>
+            </Link>
+          ))}
         </div>
       </div>
       <footer className={styles.footer}>

@@ -10,17 +10,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="pt-BR">
       <body>
-        <header style={{ 
-          background: "#222", 
-          color: "#fff", 
-          padding: "1rem", 
-          display: "flex", 
-          justifyContent: "space-between", 
-          alignItems: "center" 
-        }}>
-          <h1 style={{ margin: 0 }}>Meu Blog</h1>
+        <header className="bg-[#222] text-white p-4 flex justify-between items-center">
+          <h1 className="m-0 text-xl font-bold">Meu Blog</h1>
           <nav>
-            <Link href="/" style={{ color: "#fff", marginRight: "1rem" }}>
+            <Link href="/" className="text-white mr-4 hover:underline">
               Home
             </Link>
           </nav>
